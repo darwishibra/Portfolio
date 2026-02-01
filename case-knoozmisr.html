@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KnoozMisr Case Study, Ibrahim Darwish</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark border-bottom">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html">Ibrahim Darwish</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="work.html">Work</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Case Study Header -->
+    <section class="case-header py-5">
+        <div class="container">
+            <a href="work.html" class="text-decoration-none text-muted mb-3 d-inline-block">← Back to Work</a>
+            <h1 class="display-3 fw-bold mb-3">KnoozMisr</h1>
+            <p class="lead fs-4 mb-4">E-commerce platform connecting Egyptian artisans with global customers.</p>
+            <div class="d-flex gap-2 flex-wrap">
+                <span class="badge bg-secondary">E-commerce</span>
+                <span class="badge bg-secondary">Branding</span>
+                <span class="badge bg-secondary">Frontend</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="case-content py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    
+                    <!-- Overview -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Overview</h2>
+                        <p>KnoozMisr is an e-commerce site for handmade Egyptian crafts. I designed and built the responsive frontend, product pages, checkout flow, mobile navigation.</p>
+                        <p>It was a freelance project for a small business that wanted a clean, professional storefront. I focused on making it fast, readable, and mobile-friendly.</p>
+                    </div>
+
+                    <!-- Problem -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Problem</h2>
+                        <p>The client was selling on Instagram but needed a real website. They wanted something that looked trustworthy and worked well on phones (most of their traffic).</p>
+                        <p>E-commerce templates felt generic and cluttered. The goal was a cleaner look with good product photos, clear pricing, and an easy checkout.</p>
+                    </div>
+
+                    <!-- Constraints -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Constraints</h2>
+                        <ul>
+                            <li>Had to integrate with Shopify backend (client didn't want to switch platforms)</li>
+                            <li>Mobile was the priority, 60% of visitors were on phones</li>
+                            <li>Budget meant no custom backend work</li>
+                            <li>Client wanted to add products themselves, so the UI needed to be flexible</li>
+                        </ul>
+                    </div>
+
+                    <!-- Solution -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Solution</h2>
+                        <p>I built a component library: product cards, category headers, image galleries, checkout steps. Each component works at any screen size and handles different content lengths.</p>
+                        <p>The product page puts the image first (full-width on mobile), then price and buy button, then description. On desktop, it's side-by-side. Simple and predictable.</p>
+                    </div>
+
+                    <!-- UI Decisions -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">UI Decisions</h2>
+                        <ul>
+                            <li><strong>Reusable components:</strong> Built 8 core components (ProductCard, ImageGallery, CategoryNav, etc.). The client can add new pages by reusing these pieces. Keeps the design consistent without me.</li>
+                            <li><strong>Typography hierarchy:</strong> Product titles are 32px bold, prices are 24px, descriptions are 16px. Sounds basic, but it makes scanning fast. Titles stand out, prices are obvious, details are secondary.</li>
+                            <li><strong>Spacing system:</strong> Used 8px increments (8, 16, 24, 32). Margins between sections are 32px, padding inside cards is 16px. Keeps everything aligned without measuring each element.</li>
+                            <li><strong>Mobile-first navigation:</strong> Categories are a bottom tab bar on mobile, a horizontal menu on desktop. Tried a hamburger menu first, users didn't open it. Bottom tabs are thumb-friendly and always visible.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Screenshot -->
+                    <div class="mb-5">
+                        <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);">
+                            <img src="assets/knoozmisr.png" alt="KnoozMisr Produce Marketplace" class="img-fluid" style="width: 100%; display: block;">
+                        </div>
+                    </div>
+
+                    <!-- What I Learned -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">What I Learned</h2>
+                        <ul>
+                            <li><strong>Spacing matters more than I expected:</strong> First version had inconsistent margins (20px here, 15px there). It looked messy even though the layout was fine. Switching to an 8px system made everything feel tighter and more professional.</li>
+                            <li><strong>Build for the client's workflow:</strong> I designed a complex product editor with custom fields. Client never used it, they just wanted to paste from Excel. Rebuilt it to match their actual process. Lesson: watch how they work before building tools.</li>
+                            <li><strong>Component reuse pays off fast:</strong> Spent two days building reusable components. Thought it was overkill for a 10-page site. Then the client asked for 20 more pages. Took me three hours instead of three weeks because I could reuse everything.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="d-flex justify-content-between pt-4 border-top">
+                        <a href="case-mypapyrus.html" class="text-decoration-none">← Previous Project</a>
+                        <a href="case-powerbi.html" class="text-decoration-none">Next Project →</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 border-top mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="text-muted mb-0">© 2026 Ibrahim Darwish</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex gap-3 justify-content-md-end justify-content-start">
+                        <a href="https://www.linkedin.com/in/darwishibrahim/" target="_blank" class="text-muted text-decoration-none">LinkedIn</a>
+                        <a href="https://github.com/darwishibra" target="_blank" class="text-muted text-decoration-none">GitHub</a>
+                        <a href="assets/resume.pdf" target="_blank" class="text-muted text-decoration-none">Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

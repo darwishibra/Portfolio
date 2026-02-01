@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPapyrus Case Study, Ibrahim Darwish</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark border-bottom">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html">Ibrahim Darwish</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="work.html">Work</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Case Study Header -->
+    <section class="case-header py-5">
+        <div class="container">
+            <a href="work.html" class="text-decoration-none text-muted mb-3 d-inline-block">← Back to Work</a>
+            <h1 class="display-3 fw-bold mb-3">MyPapyrus</h1>
+            <p class="lead fs-4 mb-4">Web app that converts your name into custom hieroglyph art you can order as a poster or download.</p>
+            <div class="d-flex gap-2 flex-wrap">
+                <span class="badge bg-secondary">UI/UX Design</span>
+                <span class="badge bg-secondary">React</span>
+                <span class="badge bg-secondary">E-commerce</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="case-content py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    
+                    <!-- Overview -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Overview</h2>
+                        <p>MyPapyrus lets you type your name and instantly see it rendered in hieroglyphs. You can customize colors, backgrounds, and layouts, then order a printed poster or download the digital file.</p>
+                        <p>I designed the UI and built the frontend. A teammate handled the hieroglyph translation algorithm and printing fulfillment.</p>
+                    </div>
+
+                    <!-- Problem -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Problem</h2>
+                        <p>People want personalized art, but most customization tools either overwhelm you with options or don't show you what you're buying until checkout. You pick settings blindly, hope it looks good, then wait two weeks for a poster that might not match what you imagined.</p>
+                        <p>The goal was to make the preview the focus. You should see your design update in real-time and know exactly what you're getting before paying.</p>
+                    </div>
+
+                    <!-- Constraints -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Constraints</h2>
+                        <ul>
+                            <li>Preview needed to be accurate to the printed result</li>
+                            <li>Loading hieroglyphs for every character had to be fast (under 200ms)</li>
+                            <li>Most users would be on mobile, so the editor had to work on small screens</li>
+                            <li>Printing partner required specific file formats and DPI for quality output</li>
+                        </ul>
+                    </div>
+
+                    <!-- Solution -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Solution</h2>
+                        <p>The flow is simple: type your name, watch it convert to hieroglyphs, customize if you want, then checkout. The entire experience happens on one page so you're never waiting or clicking through steps.</p>
+                        <p>The preview shows the poster exactly as it will print, same dimensions, same colors, same layout. What you see is what ships. Added a "Design Your Own" option for people who want to arrange individual hieroglyphs manually instead of using the auto-translation.</p>
+                    </div>
+
+                    <!-- UI Decisions -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">UI Decisions</h2>
+                        <ul>
+                            <li><strong>Preview-first layout:</strong> The poster preview takes up 60% of the screen. Controls are in a sidebar. This keeps the output visible while you're adjusting settings.</li>
+                            <li><strong>Live updates:</strong> Every change (color, size, orientation) updates the preview instantly. No "apply" button. If typing feels laggy, people assume the tool is slow even if rendering is fast.</li>
+                            <li><strong>Preset styles:</strong> Most users don't want to fiddle with settings. Added one-click presets: "Classic," "Modern," "Papyrus Scroll." Each preset changes colors, fonts, and borders in one tap.</li>
+                            <li><strong>Mobile-first controls:</strong> Used large color swatches (60px) instead of a color picker. Sliders for size instead of number inputs. Everything works with thumbs, not mouse precision.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Screenshot -->
+                    <div class="mb-5">
+                        <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);">
+                            <img src="assets/mypapyrus.png" alt="MyPapyrus Hieroglyphic Art" class="img-fluid" style="width: 100%; display: block;">
+                        </div>
+                    </div>
+
+                    <!-- What I Learned -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">What I Learned</h2>
+                        <ul>
+                            <li><strong>Preview performance matters more than I thought:</strong> Even a 300ms delay between typing and seeing hieroglyphs made users stop and wait. Dropped it to 150ms by preloading common characters. That small change made it feel instant.</li>
+                            <li><strong>Most people don't customize:</strong> I built 15 customization options thinking people would love tweaking. 70% of users stuck with defaults. Lesson: make defaults great, treat customization as optional.</li>
+                            <li><strong>Show the end result early:</strong> Initial versions hid the preview until you finished typing. Users felt uncertain. Moving the preview above the input and showing it from the first letter made a huge difference. People need to see progress immediately.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="d-flex justify-content-between pt-4 border-top">
+                        <a href="case-bladesync.html" class="text-decoration-none">← Previous Project</a>
+                        <a href="case-knoozmisr.html" class="text-decoration-none">Next Project →</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 border-top mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="text-muted mb-0">© 2026 Ibrahim Darwish</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex gap-3 justify-content-md-end justify-content-start">
+                        <a href="https://www.linkedin.com/in/darwishibrahim/" target="_blank" class="text-muted text-decoration-none">LinkedIn</a>
+                        <a href="https://github.com/darwishibra" target="_blank" class="text-muted text-decoration-none">GitHub</a>
+                        <a href="assets/resume.pdf" target="_blank" class="text-muted text-decoration-none">Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

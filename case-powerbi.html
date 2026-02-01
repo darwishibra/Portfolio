@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power BI Dashboard Case Study, Ibrahim Darwish</title>
+    
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark border-bottom">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold" href="index.html">Ibrahim Darwish</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="work.html">Work</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Case Study Header -->
+    <section class="case-header py-5">
+        <div class="container">
+            <a href="work.html" class="text-decoration-none text-muted mb-3 d-inline-block">← Back to Work</a>
+            <h1 class="display-3 fw-bold mb-3">Power BI Dashboard</h1>
+            <p class="lead fs-4 mb-4">Custom data visualization dashboards that turn complex datasets into clear insights.</p>
+            <div class="d-flex gap-2 flex-wrap">
+                <span class="badge bg-secondary">Data Viz</span>
+                <span class="badge bg-secondary">Analytics</span>
+                <span class="badge bg-secondary">Power BI</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Content -->
+    <section class="case-content py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    
+                    <!-- Overview -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Overview</h2>
+                        <p>I design Power BI dashboards for small business clients. The focus is on visual clarity, making data readable for non-technical users who need to make decisions fast.</p>
+                        <p>Most projects are sales or operations dashboards. I handle layout, KPI selection, color coding, and filtering UI.</p>
+                    </div>
+
+                    <!-- Problem -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Problem</h2>
+                        <p>Clients had data in Excel but couldn't see patterns. They wanted dashboards but didn't know what to show or how to arrange it.</p>
+                        <p>Default Power BI templates are cluttered and hard to read. Users don't know which number matters or what to do with the information. The goal was to make dashboards scannable and actionable.</p>
+                    </div>
+
+                    <!-- Constraints -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Constraints</h2>
+                        <ul>
+                            <li>Users aren't data analysts, they needed simple, obvious visuals</li>
+                            <li>Had to work within Power BI's limitations (can't use custom code for visuals)</li>
+                            <li>Data sources were messy Excel files with inconsistent column names</li>
+                            <li>Mobile viewing was required but Power BI's mobile layouts are limited</li>
+                        </ul>
+                    </div>
+
+                    <!-- Solution -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">Solution</h2>
+                        <p>I start with KPI hierarchy. Put the most important number at the top in large text. Secondary metrics below in smaller cards. Details and breakdowns go last.</p>
+                        <p>For a retail client: "Total Sales" is the hero number. Below that are "Sales vs. Target" and "Top Products." Bottom section has a line chart showing trends. They scan top-to-bottom and know if the month is good or bad in five seconds.</p>
+                    </div>
+
+                    <!-- UI Decisions -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">UI Decisions</h2>
+                        <ul>
+                            <li><strong>KPI hierarchy:</strong> One big number at the top (48pt font). Supporting metrics in medium cards (24pt). Charts and tables at the bottom. People read top to bottom, so priority goes up top.</li>
+                            <li><strong>Layout grid:</strong> Used a 12-column grid in Power BI. KPIs span 4 columns each, charts span 6 or 12. Everything aligns. Sounds basic but most dashboards have misaligned boxes and uneven spacing.</li>
+                            <li><strong>Filter placement:</strong> Filters are always at the top-left. Date range first, then category filters. Consistent placement means users don't hunt for controls.</li>
+                            <li><strong>Color for meaning only:</strong> Green = good, red = bad, blue = neutral. No gradients, no decorative colors. If a number is green, you know it's above target. If it's red, it needs attention.</li>
+                            <li><strong>Limit chart types:</strong> Bar charts for comparisons, line charts for trends, cards for single numbers. That's it. Pie charts and scatter plots confuse non-technical users.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Screenshot -->
+                    <div class="mb-5">
+                        <div style="border-radius: 8px; overflow: hidden; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);">
+                            <img src="assets/powerbi.png" alt="Power BI Analytics Dashboard" class="img-fluid" style="width: 100%; display: block;">
+                        </div>
+                    </div>
+
+                    <!-- What I Learned -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-3">What I Learned</h2>
+                        <ul>
+                            <li><strong>One main metric per page:</strong> I used to pack 10 KPIs on one dashboard. Users didn't know where to look first. Now each page has one primary question: "How are sales?" or "Which products are selling?" Other metrics support that question. Much clearer.</li>
+                            <li><strong>Test with the actual user:</strong> Built a complex drill-down dashboard for a client. They never clicked anything, they just looked at the top number. Rebuilt it as a single-page summary. Lesson: watch how they actually use it, not how you think they should.</li>
+                            <li><strong>Labels matter more than design:</strong> Spent hours perfecting colors and spacing. User still asked "What does this number mean?" Added clear labels ("Sales This Month" instead of "MTD Revenue") and a one-line explanation under each metric. Clarity beats aesthetics.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="d-flex justify-content-between pt-4 border-top">
+                        <a href="case-knoozmisr.html" class="text-decoration-none">← Previous Project</a>
+                        <a href="work.html" class="text-decoration-none">Back to Work →</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4 border-top mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <p class="text-muted mb-0">© 2026 Ibrahim Darwish</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="d-flex gap-3 justify-content-md-end justify-content-start">
+                        <a href="https://www.linkedin.com/in/darwishibrahim/" target="_blank" class="text-muted text-decoration-none">LinkedIn</a>
+                        <a href="https://github.com/darwishibra" target="_blank" class="text-muted text-decoration-none">GitHub</a>
+                        <a href="assets/resume.pdf" target="_blank" class="text-muted text-decoration-none">Resume</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
